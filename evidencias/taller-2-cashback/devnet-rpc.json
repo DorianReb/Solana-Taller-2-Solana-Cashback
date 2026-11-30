@@ -1,0 +1,280 @@
+{
+  "fechaConsultaUtc": "2026-11-30T03:51:28.235Z",
+  "rpc": "https://api.devnet.solana.com",
+  "compromiso": "finalized",
+  "slotFinalDeReferencia": 527817221,
+  "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "programa": "56JhnVS8ZYWpNnio1kz3YpoZTxUPEHxmpy366ZK4tHjk",
+  "registro": {
+    "direccion": "8XDtfPE6AKSKPiKXEFnqnyzhaxs1tAhoU87GGuBFio3S",
+    "enlace": "https://explorer.solana.com/address/8XDtfPE6AKSKPiKXEFnqnyzhaxs1tAhoU87GGuBFio3S?cluster=devnet",
+    "negocio": "Cafe WayLearn D1",
+    "autoridad": "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP",
+    "clientes": 3,
+    "ventasActivas": 5,
+    "unidades": 221,
+    "cuentasCliente": [
+      {
+        "id": 1,
+        "ventas": [
+          {
+            "sku": "CAF01",
+            "monto": 40
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "ventas": [
+          {
+            "sku": "CAF02",
+            "monto": 50
+          },
+          {
+            "sku": "CAF01",
+            "monto": 40
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "ventas": [
+          {
+            "sku": "CAF02",
+            "monto": 51
+          },
+          {
+            "sku": "CAF01",
+            "monto": 40
+          }
+        ]
+      }
+    ],
+    "pdasDePruebaCerradas": {
+      "CBK01": "5m517KiYezBKyHy2U952Tva8wrRcqx2zyQNYZVKhSNqF",
+      "CBK02": "J89KNmivRgP1fXqMka4KUb8oEonYsbmQwhngEf9p99Up"
+    }
+  },
+  "mint": {
+    "direccion": "5T6Uz1o6bdQz6diDvows3TVYFJDUkvxQbWQjMBKZNxzS",
+    "enlace": "https://explorer.solana.com/address/5T6Uz1o6bdQz6diDvows3TVYFJDUkvxQbWQjMBKZNxzS?cluster=devnet",
+    "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimales": 2,
+    "suministroBase": "100000000",
+    "autoridadEmision": "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP",
+    "autoridadCongelamiento": null,
+    "extensiones": [
+      "MetadataPointer",
+      "PermanentDelegate",
+      "TokenMetadata"
+    ],
+    "delegadoPermanente": "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP",
+    "autoridadPuntero": "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP",
+    "punteroMetadata": "5T6Uz1o6bdQz6diDvows3TVYFJDUkvxQbWQjMBKZNxzS",
+    "metadata": {
+      "mint": "5T6Uz1o6bdQz6diDvows3TVYFJDUkvxQbWQjMBKZNxzS",
+      "nombre": "Cashback Cafe WayLearn D1",
+      "simbolo": "CBK",
+      "uri": "",
+      "autoridadActualizacion": "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP"
+    }
+  },
+  "saldos": {
+    "reserva": {
+      "ata": "CVjR69U9xNXo2hPDo6UzLceJjMtu3EX6EedcVpairQes",
+      "titular": "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP",
+      "unidadesBase": "100000000",
+      "CBK": "1000000"
+    },
+    "cliente": {
+      "ata": "5E3itnsngKENUm6thzkMhHyeWgK911MxeCTjDn2YXRP",
+      "titular": "6ocCaRDxKkqmhXRnGbo8UCz3JEH6EdYDaLx6EbNmiorm",
+      "unidadesBase": "0",
+      "CBK": "0"
+    }
+  },
+  "transacciones": {
+    "creacion": {
+      "firma": "r4hkWQkiqAjSdkrWfLFpYm9mHeFtcK8YT4BY6PySURb9AfLGC5vQMvaezwNnagkL25Xbqd1JSNmJViShcUhwTDP",
+      "enlace": "https://explorer.solana.com/tx/r4hkWQkiqAjSdkrWfLFpYm9mHeFtcK8YT4BY6PySURb9AfLGC5vQMvaezwNnagkL25Xbqd1JSNmJViShcUhwTDP?cluster=devnet",
+      "slot": 527808668,
+      "fechaUtc": "2026-11-30T03:17:10.000Z",
+      "estado": "finalized",
+      "error": null,
+      "bytes": 675,
+      "comisionLamports": 10000,
+      "firmantes": [
+        "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP",
+        "5T6Uz1o6bdQz6diDvows3TVYFJDUkvxQbWQjMBKZNxzS"
+      ],
+      "instrucciones": [
+        {
+          "programa": "11111111111111111111111111111111",
+          "tipo": "createAccount"
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "initializeMetadataPointer"
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "initializePermanentDelegate"
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "initializeMint"
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "initializeTokenMetadata"
+        },
+        {
+          "programa": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "tipo": "createIdempotent"
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "mintToChecked"
+        }
+      ],
+      "logsDeInstruccion": [
+        "Program log: MetadataPointerInstruction::Initialize",
+        "Program log: Instruction: InitializePermanentDelegate",
+        "Program log: Instruction: InitializeMint",
+        "Program log: TokenMetadataInstruction: Initialize",
+        "Program log: CreateIdempotent",
+        "Program log: Instruction: GetAccountDataSize",
+        "Program log: Instruction: InitializeImmutableOwner",
+        "Program log: Instruction: InitializeAccount3",
+        "Program log: Instruction: MintToChecked"
+      ],
+      "saldosBase": {
+        "reservaAntes": null,
+        "reservaDespues": "100000000",
+        "clienteAntes": null,
+        "clienteDespues": null
+      }
+    },
+    "venta": {
+      "firma": "53WR7DhhVCgqdtcrg8UdHRw3urzz1VxUdYLTafMJQBWCJYfGKFaU4KMkBeX1jx3yhNnkMwuSM7qAPMZYCz4JTEeN",
+      "enlace": "https://explorer.solana.com/tx/53WR7DhhVCgqdtcrg8UdHRw3urzz1VxUdYLTafMJQBWCJYfGKFaU4KMkBeX1jx3yhNnkMwuSM7qAPMZYCz4JTEeN?cluster=devnet",
+      "slot": 527811252,
+      "fechaUtc": "2026-11-30T03:27:33.000Z",
+      "estado": "finalized",
+      "error": null,
+      "bytes": 615,
+      "comisionLamports": 80000,
+      "firmantes": [
+        "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP"
+      ],
+      "instrucciones": [
+        {
+          "programa": "ComputeBudget111111111111111111111111111111",
+          "tipo": null
+        },
+        {
+          "programa": "ComputeBudget111111111111111111111111111111",
+          "tipo": null
+        },
+        {
+          "programa": "56JhnVS8ZYWpNnio1kz3YpoZTxUPEHxmpy366ZK4tHjk",
+          "tipo": null
+        },
+        {
+          "programa": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "tipo": "createIdempotent"
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "transferChecked"
+        }
+      ],
+      "logsDeInstruccion": [
+        "Program log: Instruction: RegistrarVenta",
+        "Program log: CreateIdempotent",
+        "Program log: Instruction: GetAccountDataSize",
+        "Program log: Instruction: InitializeImmutableOwner",
+        "Program log: Instruction: InitializeAccount3",
+        "Program log: Instruction: TransferChecked"
+      ],
+      "saldosBase": {
+        "reservaAntes": "100000000",
+        "reservaDespues": "99999775",
+        "clienteAntes": null,
+        "clienteDespues": "225"
+      }
+    },
+    "devolucion": {
+      "firma": "5PyEu2tGMm54aRM5KPpZt4j7vCc69PE52PF6bpvBhYbwnvP7QnT5oDs5o99F1QiXXdPvKNurum3yt4cys7PAKEWA",
+      "enlace": "https://explorer.solana.com/tx/5PyEu2tGMm54aRM5KPpZt4j7vCc69PE52PF6bpvBhYbwnvP7QnT5oDs5o99F1QiXXdPvKNurum3yt4cys7PAKEWA?cluster=devnet",
+      "slot": 527812630,
+      "fechaUtc": "2026-11-30T03:33:03.000Z",
+      "estado": "finalized",
+      "error": null,
+      "bytes": 485,
+      "comisionLamports": 80000,
+      "firmantes": [
+        "4MLWSDn6uVjyr6H3rjDy4h72eCTyeENDXQ851NVhezXP"
+      ],
+      "instrucciones": [
+        {
+          "programa": "ComputeBudget111111111111111111111111111111",
+          "tipo": null
+        },
+        {
+          "programa": "ComputeBudget111111111111111111111111111111",
+          "tipo": null
+        },
+        {
+          "programa": "56JhnVS8ZYWpNnio1kz3YpoZTxUPEHxmpy366ZK4tHjk",
+          "tipo": null
+        },
+        {
+          "programa": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "tipo": "transferChecked"
+        }
+      ],
+      "logsDeInstruccion": [
+        "Program log: Instruction: HacerDevolucion",
+        "Program log: Instruction: TransferChecked"
+      ],
+      "saldosBase": {
+        "reservaAntes": "99999775",
+        "reservaDespues": "100000000",
+        "clienteAntes": "225",
+        "clienteDespues": "0"
+      }
+    }
+  },
+  "flujoSinCashback": [
+    {
+      "firma": "2BhmETVUTzJ1UGx7sfnCeHnhZms1duHgZQuYQgqdYWLMJaJzBt67qnTsdCtSQykU6KcS2sisrFvvku1xDoHrTYTi",
+      "enlace": "https://explorer.solana.com/tx/2BhmETVUTzJ1UGx7sfnCeHnhZms1duHgZQuYQgqdYWLMJaJzBt67qnTsdCtSQykU6KcS2sisrFvvku1xDoHrTYTi?cluster=devnet",
+      "estado": "finalized",
+      "slot": 527813005,
+      "instruccionesRegistro": [
+        "Program log: Instruction: RegistrarVenta"
+      ]
+    },
+    {
+      "firma": "2F9CTD6KUs5zFBqCMarPpJD92G7jA8zhDugTtNvxuuZ5QZfs3WoQx2hZHnhSA92ZCHXDpVRnzUthVeaHyo3XR13x",
+      "enlace": "https://explorer.solana.com/tx/2F9CTD6KUs5zFBqCMarPpJD92G7jA8zhDugTtNvxuuZ5QZfs3WoQx2hZHnhSA92ZCHXDpVRnzUthVeaHyo3XR13x?cluster=devnet",
+      "estado": "finalized",
+      "slot": 527813248,
+      "instruccionesRegistro": [
+        "Program log: Instruction: CambiarMonto",
+        "Program log: El monto de la venta con sku: CBK02, paso de: 45, a: 46"
+      ]
+    },
+    {
+      "firma": "5QUPD4C46vbB3SbV6aicwa18mDboMpnPcRfPfBuoitDAVMjjsvvY3xDZqpvooJWpvQwv5E9RLxoqXVSrwRwAmuxE",
+      "enlace": "https://explorer.solana.com/tx/5QUPD4C46vbB3SbV6aicwa18mDboMpnPcRfPfBuoitDAVMjjsvvY3xDZqpvooJWpvQwv5E9RLxoqXVSrwRwAmuxE?cluster=devnet",
+      "estado": "finalized",
+      "slot": 527816280,
+      "instruccionesRegistro": [
+        "Program log: Instruction: HacerDevolucion"
+      ]
+    }
+  ],
+  "firmasConErrorEnHistorialCBK01": []
+}
